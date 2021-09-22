@@ -8,7 +8,7 @@ You can check this automation [here](https://github.com/asseinfo/react-kanban/bl
 
 ### Requirements
 
-- **`write` authorization in this the repo**
+- **`write` authorization in this repo**
 
 - **NPM Token**
 
