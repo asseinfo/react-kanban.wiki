@@ -8,6 +8,8 @@ You can check this automation [here](https://github.com/asseinfo/react-kanban/bl
 
 ### Requirements
 
+- **`write` authorization in this the repo**
+
 - **NPM Token**
 
 [You'll need a NPM token](https://www.npmjs.com/settings/lourenci/tokens). This token needs the `publish` authorization.
